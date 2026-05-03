@@ -12,9 +12,17 @@
   padding:15px 20px;
   border-radius: 10px;
   margin-right: 10px;
-  margin-left: 10;
+  margin-left: 10px;
   margin-bottom: 20px;
   }
 .chat-message-profile{
   width:45px;
+  height:45px;
+  border-radius: 50%;
+  background-color: rgb(25,135,84);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
   }
